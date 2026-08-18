@@ -35,6 +35,6 @@ run/
 # java
 
 hs_err_*.log
-replay_*.log
+replay_*.lo
 *.hprof
 *.jfr

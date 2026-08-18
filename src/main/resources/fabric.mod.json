@@ -1,25 +1,25 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "simplecalc",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Simple Calculator",
+	"description": "A calc capable of evaluating semi-complex mathematical expressions! (short for calculator)",
 	"authors": [
-		"Me!"
+		"urajk, Email: @jkaradou2006@gmail.com"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"icon": "assets/modid/calcicon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.SimpleCalc.simpleCalc"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.SimpleCalc.client.CalcClient"
 		]
 	},
 	"mixins": [
